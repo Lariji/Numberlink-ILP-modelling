@@ -5,16 +5,16 @@ This repository contains my final year Computer Science dissertation project at 
 The system parses text-based puzzle configurations, translates the game rules into mathematical constraints, and utilizes solvers to find the optimal paths if there are any. It also utilises three different illegal loop removal techniques, MTZ, DFJ, and commodity flow.
 
 ## Tech Stack
-* **Language: Python
-* **Mathematical Modeling: PuLP
-* **Solvers: CBC, HiGHS
-* **Data Handling: Pandas
+* Language: Python
+* Mathematical Modeling: PuLP
+* Solvers: CBC, HiGHS
+* Data Handling: Pandas
 
 ## Key Features
-* **Custom Parser: Reads and translates Numberlink puzzles from .txt files into solvable grid arrays.
-* **Mathematical Engine: Translates game rules into strict ILP constraints.
-* **Automated Testing Suite: Capable of running single puzzles to show pathing, or batch-processing entire folders.
-* **Performance Analytics: Automatically times execution and logs success rates, optimality, and speeds to a .csv file for data analysis.
+* Custom Parser: Reads and translates Numberlink puzzles from .txt files into solvable grid arrays.
+* Mathematical Engine: Translates game rules into strict ILP constraints.
+* Automated Testing Suite: Capable of running single puzzles to show pathing, or batch-processing entire folders.
+* Performance Analytics: Automatically times execution and logs success rates, optimality, and speeds to a .csv file for data analysis.
 
 ## Repository Structure
 * `/src` - Contains the core logic (parser.py, solver.py).
